@@ -1,0 +1,26 @@
+{
+  "selected": "always",
+  "criteria": "positive train & validation return; largest validation Sharpe; always fallback if none",
+  "threshold": null,
+  "split": {
+    "train": [
+      "2023-01-01",
+      "2024-01-01"
+    ],
+    "validation": [
+      "2024-01-01",
+      "2025-01-01"
+    ],
+    "holdout": [
+      "2025-01-01",
+      "2026-01-01"
+    ]
+  },
+  "parameters": {
+    "initial": 5000,
+    "spot_cost": 0.0012,
+    "perp_cost": 0.0006,
+    "allocation": 0.4
+  },
+  "status": "research only"
+}

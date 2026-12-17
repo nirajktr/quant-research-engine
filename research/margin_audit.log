@@ -1,0 +1,28 @@
+{
+  "BTC": {
+    "min_intrabar_proxy_margin_ratio": 0.8869498239949433,
+    "date_min": "2025-10-06 16:00:00+00:00",
+    "bars_under_15pct_buffer": 0,
+    "bars_under_assumed_0_5pct_maintenance": 0,
+    "funding_mark_pnl": 114.28270078208278
+  },
+  "ETH": {
+    "min_intrabar_proxy_margin_ratio": 0.7042690635653301,
+    "date_min": "2025-08-24 16:00:00+00:00",
+    "bars_under_15pct_buffer": 0,
+    "bars_under_assumed_0_5pct_maintenance": 0,
+    "funding_mark_pnl": 95.49027446803203
+  },
+  "mark_adjusted_metrics": {
+    "days": 365,
+    "total_return": 0.019650640997501023,
+    "annualized_return": 0.019650640997501023,
+    "annualized_volatility": 0.0015589624312639621,
+    "sharpe": 12.483809846580826,
+    "sortino": 20.460499681475866,
+    "max_drawdown": -0.0006682556216320856,
+    "calmar": 29.40587458061051
+  },
+  "hypothetical_4pct_cash_hurdle_sharpe": -12.675757602629204,
+  "note": "0.5% maintenance is an assumed stress threshold, not an exchange-specific liquidation model. No collateral transfers; 8h mark high gives a conservative short-account proxy. Cash hurdle hypothetical, not current market rate."
+}

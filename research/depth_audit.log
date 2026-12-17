@@ -1,0 +1,44 @@
+[
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-45000-C",
+    "received_at": "2026-12-17T01:54:39.404988+00:00",
+    "bid_levels": 10,
+    "ask_levels": 7
+  },
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-44500-C",
+    "received_at": "2026-12-17T01:54:39.389016+00:00",
+    "bid_levels": 7,
+    "ask_levels": 6
+  },
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-45500-C",
+    "received_at": "2026-12-17T01:54:39.387838+00:00",
+    "bid_levels": 9,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1380-C",
+    "received_at": "2026-12-17T01:54:41.847968+00:00",
+    "bid_levels": 9,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1400-C",
+    "received_at": "2026-12-17T01:54:41.843527+00:00",
+    "bid_levels": 10,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1360-C",
+    "received_at": "2026-12-17T01:54:41.848802+00:00",
+    "bid_levels": 7,
+    "ask_levels": 7
+  }
+]

@@ -1,0 +1,14 @@
+test_bootstrap_determinism (test_engine.Backtest.test_bootstrap_determinism) ... ok
+test_funding_cashflow_no_lookahead (test_engine.Backtest.test_funding_cashflow_no_lookahead) ... ok
+test_offsetting_basis (test_engine.Backtest.test_offsetting_basis) ... ok
+test_timestamps (test_engine.Backtest.test_timestamps) ... ok
+test_depth_and_fee (test_engine.Execution.test_depth_and_fee) ... ok
+test_nested_contract_logic (test_engine.Execution.test_nested_contract_logic) ... ok
+test_flat_smile_digital (test_engine.Pricing.test_flat_smile_digital) ... ok
+test_impossible_quote (test_engine.Pricing.test_impossible_quote) ... ok
+test_put_call_parity_iv (test_engine.Pricing.test_put_call_parity_iv) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.034s
+
+OK

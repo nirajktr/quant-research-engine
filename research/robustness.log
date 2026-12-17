@@ -1,0 +1,14 @@
+{
+  "validation_family_max_raw_sharpe": 14.973114177125703,
+  "centered_block_bootstrap_family_pvalue": 0.0004997501249375312,
+  "reps": 2000,
+  "block_days": 14,
+  "candidate_sharpes": {
+    "always": 14.973114177125703,
+    "positive": 13.239920311523216,
+    "screen_0.5bp": 8.760055961622058,
+    "screen_1bp": 5.272442560214088,
+    "screen_1.5bp": 2.989439921827379
+  },
+  "note": "Diagnostic against zero raw return under centered stationary-block null, not proof of alpha; dependence/nonstationarity and omitted risks dominate. No holdout tuning."
+}

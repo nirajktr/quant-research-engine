@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+pandas>=2.0,<4
+scipy>=1.10,<2
+matplotlib>=3.7,<4
+PyYAML>=6,<7
+streamlit>=1.35,<2
+plotly>=5.20,<7

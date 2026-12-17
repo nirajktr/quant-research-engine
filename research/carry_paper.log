@@ -1,0 +1,17 @@
+{
+  "positions": {},
+  "observations": {
+    "BTC": {
+      "timestamp": "2026-12-17T01:51:36.821788+00:00",
+      "status": "data_unavailable_no_new_fill",
+      "error": "HTTP Error 451: Unknown"
+    },
+    "ETH": {
+      "timestamp": "2026-12-17T01:51:44.279983+00:00",
+      "status": "data_unavailable_no_new_fill",
+      "error": "HTTP Error 451: Unknown"
+    }
+  },
+  "started_at": "2026-12-17T01:51:36.821769+00:00",
+  "updated_at": "2026-12-17T01:51:51.283219+00:00"
+}

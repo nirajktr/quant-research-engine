@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-01.zip",
+    "sha256": "7cf0df63235b64fb182c3d7045ca3fa28c083cf011676e679ce0e1d8ea4d3965",
+    "size": 3217
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-02.zip",
+    "sha256": "032db5396f15df10a97873ecb799bee25fffa41759c7f9febe5e95fe0b246465",
+    "size": 2850
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-03.zip",
+    "sha256": "28cff2503e65c265c712201c3a18468d017481be511e6903e95b29a3a3238798",
+    "size": 3120
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-04.zip",
+    "sha256": "4a0f723f3a0a6a02886197d837bcc15375c748fb50b6d57ce44c3c6e9efbfb64",
+    "size": 3010
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-05.zip",
+    "sha256": "a53834fef2589c499c86f97fca946ea1686685756b2da4f80f3053cbe5f971bd",
+    "size": 3194
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-06.zip",
+    "sha256": "f57e4c5eb5c7498de4bbe504a5d2e280a4cfcf958207890979a5adc52454ed89",
+    "size": 3021
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-07.zip",
+    "sha256": "9a7520c007d5e7b7cd363afd5135b17672e613c0178d4d1cd3626044fe28094f",
+    "size": 3199
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-08.zip",
+    "sha256": "72090803ff9fe94a790ef7782bcb0f1c80f4a5872be965d7181fa6697607bee5",
+    "size": 3229
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-09.zip",
+    "sha256": "eef5c03b527f7fc8d6428359b17aeda2c13cd1b7e3a8381256a8403a427cc1b6",
+    "size": 2984
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-10.zip",
+    "sha256": "bc8f7e30aed80858b2cc20f2a84412e5260a0ed5ae418b8dcca65e38d9b66f95",
+    "size": 3249
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-11.zip",
+    "sha256": "429f3010808d2122e6a952bba9ea71acd7873321d37938e6cf1441afc2761131",
+    "size": 3100
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/8h/BTCUSDT-8h-2025-12.zip",
+    "sha256": "332b2cff4fc4fb429068ee3459e6e061667fc006917cce11f3b1f93cf82cf2f6",
+    "size": 3165
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-01.zip",
+    "sha256": "811cff7da0eb9cba607395741f3b5e7b90c387738a7db87b6d62753c94dc6f26",
+    "size": 3126
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-02.zip",
+    "sha256": "7472588a7b7b333c9be47cebf7d1c7a95e1d67a8f199f76078a1f43c84f947ea",
+    "size": 2866
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-03.zip",
+    "sha256": "0345ae72ea52ed81d824192182ea5d87eeb5d72b36cd36172d8f686192e4d6b8",
+    "size": 3084
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-04.zip",
+    "sha256": "6d66d89f554b065b01bb59e21dea80a7cb76a95c7e75260e2f47c170d493139b",
+    "size": 2979
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-05.zip",
+    "sha256": "cdda4f7892c5fe2fd2b42811d84ecb9ca20be46e222595fff4fe763d266cc30f",
+    "size": 3144
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-06.zip",
+    "sha256": "1877bb5c14c45e021046097ab65f68d07953231b57564146a3b9539835d27510",
+    "size": 2950
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-07.zip",
+    "sha256": "a0b119001e82ec28ea691937885c54cfe36483d7f29c8314f41b9c648e875e53",
+    "size": 3185
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-08.zip",
+    "sha256": "85b32d46c1a560feb1a5b6b19857e23bbd12d191f4cc8ebba6a0fc6a9b1b09d8",
+    "size": 3112
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-09.zip",
+    "sha256": "d47a3d6cba5f7bff6a06404f118e803b6b6fbee7f6dbd237d609b77e5982c730",
+    "size": 2995
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-10.zip",
+    "sha256": "975267f91d13a8d8a9bb32105e8b9c85e15f22f6006ddb9679c077b8294b0fa5",
+    "size": 3145
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-11.zip",
+    "sha256": "ba8a536b6608509440f14bdd950c5df8386954f6964b199bb4d156f9bc75a094",
+    "size": 3084
+  },
+  {
+    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/8h/ETHUSDT-8h-2025-12.zip",
+    "sha256": "476aa41ac77220e97d4ab1e93adfbaaf02fd0875de5f6ec8ede474ff11a85d5e",
+    "size": 3033
+  }
+]

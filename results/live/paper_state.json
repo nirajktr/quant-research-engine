@@ -1,0 +1,11 @@
+{
+  "cash": 1000,
+  "initial_cash": 1000,
+  "pending": [],
+  "positions": [],
+  "closed": [],
+  "scans": 12,
+  "started_at": "2026-12-17T01:49:17.105597+00:00",
+  "updated_at": "2026-12-17T02:42:32.032373+00:00",
+  "marked_equity": 1000
+}

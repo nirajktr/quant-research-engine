@@ -1,0 +1,22 @@
+carry:
+  assets: [BTC, ETH]
+  capital_per_asset: 5000
+  # Assumed all-in per-leg cost (fee plus slippage), not a verified account tier
+  spot_cost: 0.0012
+  perp_cost: 0.0006
+  allocation: 0.40
+scanner:
+  assets: [BTC, ETH]
+  series: {BTC: KXBTCD, ETH: KXETH}
+  market_pages: 2
+  max_market_requests: 12
+  fee_multiplier_default: 1.0
+  size: 10
+  min_pair_edge: 0.02
+  slippage_per_leg: 0.01
+  min_model_edge: 0.03
+  expiry_tolerance_hours: 0.25
+  max_snapshot_age_seconds: 120
+  paper_capital: 1000
+  poll_seconds: 60
+  max_open_pairs: 5

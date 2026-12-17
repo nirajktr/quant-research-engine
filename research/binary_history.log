@@ -1,0 +1,20 @@
+{
+  "events_requested": [
+    "KXBTCD-26SEP0117",
+    "KXBTCD-26SEP0217",
+    "KXBTCD-26SEP0317",
+    "KXBTCD-26SEP0417",
+    "KXBTCD-26SEP0517",
+    "KXBTCD-26SEP0617",
+    "KXBTCD-26SEP0717"
+  ],
+  "events_with_quotes": 7,
+  "contracts_with_quotes": 26,
+  "candle_rows": 1120,
+  "same_rule_pair_checks": 1956,
+  "indicative_above_threshold": 0,
+  "still_qualified_next_hour": 0,
+  "brier_descriptive": 0.14177115384615385,
+  "errors": [],
+  "caveat": "Hourly bid/ask closes are not synchronous quotes or executable depth. Settlement outcomes only used for descriptive calibration. No P&L computed."
+}

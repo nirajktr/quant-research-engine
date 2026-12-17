@@ -1,0 +1,728 @@
+[
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-45000-C",
+    "received_at": "2026-12-17T01:54:39.404988+00:00",
+    "book": {
+      "timestamp": 1797472479108,
+      "state": "open",
+      "stats": {
+        "high": 0.01,
+        "low": 0.0005,
+        "volume": 99.1,
+        "price_change": -45.0,
+        "volume_delayed": 0.0,
+        "volume_realtime": 99.1,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 10721.87,
+        "volume_usd": 10721.87
+      },
+      "greeks": {
+        "delta": 0.50042,
+        "gamma": 0.00051,
+        "vega": 4.73025,
+        "theta": -155.45637,
+        "rho": 0.15422
+      },
+      "change_id": 187694698586,
+      "index_price": 44991.62,
+      "instrument_name": "BTC-17DEC26-45000-C",
+      "bids": [
+        [
+          0.0065,
+          1.5
+        ],
+        [
+          0.006,
+          36.6
+        ],
+        [
+          0.0055,
+          31.8
+        ],
+        [
+          0.005,
+          88.2
+        ],
+        [
+          0.0049,
+          1.4
+        ],
+        [
+          0.0041,
+          0.3
+        ],
+        [
+          0.0005,
+          0.2
+        ],
+        [
+          0.0003,
+          0.2
+        ],
+        [
+          0.0002,
+          0.2
+        ],
+        [
+          0.0001,
+          1.7
+        ]
+      ],
+      "asks": [
+        [
+          0.007,
+          6.4
+        ],
+        [
+          0.0075,
+          41.4
+        ],
+        [
+          0.008,
+          26.2
+        ],
+        [
+          0.0085,
+          86.8
+        ],
+        [
+          0.01,
+          0.3
+        ],
+        [
+          0.019,
+          11.8
+        ],
+        [
+          0.0335,
+          11.5
+        ]
+      ],
+      "last_price": 0.0055,
+      "settlement_price": 0.01073098,
+      "min_price": 0.0001,
+      "max_price": 0.0395,
+      "open_interest": 65.4,
+      "mark_price": 0.0069,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.007,
+      "best_bid_price": 0.0065,
+      "underlying_index": "BTC-17DEC26",
+      "estimated_delivery_price": 44991.62,
+      "underlying_price": 44994.07,
+      "mark_iv": 65.73,
+      "bid_iv": 62.45,
+      "ask_iv": 67.21,
+      "best_ask_amount": 6.4,
+      "best_bid_amount": 1.5
+    },
+    "bid_levels": 10,
+    "ask_levels": 7
+  },
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-44500-C",
+    "received_at": "2026-12-17T01:54:39.389016+00:00",
+    "book": {
+      "timestamp": 1797472478128,
+      "state": "open",
+      "stats": {
+        "high": 0.024,
+        "low": 0.0008,
+        "volume": 149.3,
+        "price_change": -33.3333,
+        "volume_delayed": 0.0,
+        "volume_realtime": 149.3,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 16555.68,
+        "volume_usd": 16555.68
+      },
+      "greeks": {
+        "delta": 0.72584,
+        "gamma": 0.00039,
+        "vega": 3.95057,
+        "theta": -140.6241,
+        "rho": 0.22236
+      },
+      "change_id": 187694693222,
+      "index_price": 44991.62,
+      "instrument_name": "BTC-17DEC26-44500-C",
+      "bids": [
+        [
+          0.0135,
+          16.2
+        ],
+        [
+          0.013,
+          15.0
+        ],
+        [
+          0.0125,
+          5.0
+        ],
+        [
+          0.012,
+          88.9
+        ],
+        [
+          0.011,
+          0.3
+        ],
+        [
+          0.0005,
+          0.1
+        ],
+        [
+          0.0001,
+          0.3
+        ]
+      ],
+      "asks": [
+        [
+          0.015,
+          31.2
+        ],
+        [
+          0.0155,
+          4.0
+        ],
+        [
+          0.016,
+          1.0
+        ],
+        [
+          0.0165,
+          73.7
+        ],
+        [
+          0.017,
+          0.3
+        ],
+        [
+          0.0445,
+          10.6
+        ]
+      ],
+      "last_price": 0.016,
+      "settlement_price": 0.01617062,
+      "min_price": 0.0001,
+      "max_price": 0.049,
+      "open_interest": 76.3,
+      "mark_price": 0.0142,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.015,
+      "best_bid_price": 0.0135,
+      "underlying_index": "BTC-17DEC26",
+      "estimated_delivery_price": 44991.62,
+      "underlying_price": 44996.05,
+      "mark_iv": 71.19,
+      "bid_iv": 62.82,
+      "ask_iv": 79.93,
+      "best_ask_amount": 31.2,
+      "best_bid_amount": 16.2
+    },
+    "bid_levels": 7,
+    "ask_levels": 6
+  },
+  {
+    "asset": "BTC",
+    "instrument": "BTC-17DEC26-45500-C",
+    "received_at": "2026-12-17T01:54:39.387838+00:00",
+    "book": {
+      "timestamp": 1797472479108,
+      "state": "open",
+      "stats": {
+        "high": 0.0105,
+        "low": 0.0002,
+        "volume": 92.6,
+        "price_change": -72.381,
+        "volume_delayed": 0.0,
+        "volume_realtime": 92.6,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 8433.56,
+        "volume_usd": 8433.56
+      },
+      "greeks": {
+        "delta": 0.24834,
+        "gamma": 0.00043,
+        "vega": 3.75455,
+        "theta": -107.84036,
+        "rho": 0.07685
+      },
+      "change_id": 187694698443,
+      "index_price": 44991.62,
+      "instrument_name": "BTC-17DEC26-45500-C",
+      "bids": [
+        [
+          0.0021,
+          40.4
+        ],
+        [
+          0.002,
+          23.8
+        ],
+        [
+          0.0019,
+          28.8
+        ],
+        [
+          0.0018,
+          22.1
+        ],
+        [
+          0.0017,
+          1.3
+        ],
+        [
+          0.0016,
+          2.0
+        ],
+        [
+          0.0014,
+          1.8
+        ],
+        [
+          0.0008,
+          94.0
+        ],
+        [
+          0.0001,
+          1.4
+        ]
+      ],
+      "asks": [
+        [
+          0.0025,
+          3.6
+        ],
+        [
+          0.0026,
+          6.3
+        ],
+        [
+          0.0027,
+          40.4
+        ],
+        [
+          0.0028,
+          37.7
+        ],
+        [
+          0.0029,
+          25.6
+        ],
+        [
+          0.003,
+          1.3
+        ],
+        [
+          0.0031,
+          1.9
+        ],
+        [
+          0.0037,
+          93.8
+        ],
+        [
+          0.0047,
+          0.3
+        ],
+        [
+          0.018,
+          3.3
+        ]
+      ],
+      "last_price": 0.0029,
+      "settlement_price": 0.00668759,
+      "min_price": 0.0001,
+      "max_price": 0.031,
+      "open_interest": 62.9,
+      "mark_price": 0.0024,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.0025,
+      "best_bid_price": 0.0021,
+      "underlying_index": "BTC-17DEC26",
+      "estimated_delivery_price": 44991.62,
+      "underlying_price": 44994.07,
+      "mark_iv": 61.69,
+      "bid_iv": 58.23,
+      "ask_iv": 63.07,
+      "best_ask_amount": 3.6,
+      "best_bid_amount": 40.4
+    },
+    "bid_levels": 9,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1380-C",
+    "received_at": "2026-12-17T01:54:41.847968+00:00",
+    "book": {
+      "timestamp": 1797472480466,
+      "state": "open",
+      "stats": {
+        "high": 0.021,
+        "low": 0.0007,
+        "volume": 1083.0,
+        "price_change": -90.4762,
+        "volume_delayed": 0.0,
+        "volume_realtime": 1083.0,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 2548.22,
+        "volume_usd": 2548.22
+      },
+      "greeks": {
+        "delta": 0.66846,
+        "gamma": 0.01487,
+        "vega": 0.13294,
+        "theta": -4.42751,
+        "rho": 0.00634
+      },
+      "change_id": 145929054425,
+      "index_price": 1390.53,
+      "instrument_name": "ETH-17DEC26-1380-C",
+      "bids": [
+        [
+          0.0105,
+          391.0
+        ],
+        [
+          0.01,
+          264.0
+        ],
+        [
+          0.009,
+          1075.0
+        ],
+        [
+          0.0085,
+          68.0
+        ],
+        [
+          0.007,
+          269.0
+        ],
+        [
+          0.0065,
+          254.0
+        ],
+        [
+          0.006,
+          243.0
+        ],
+        [
+          0.0055,
+          243.0
+        ],
+        [
+          0.005,
+          243.0
+        ]
+      ],
+      "asks": [
+        [
+          0.012,
+          305.0
+        ],
+        [
+          0.0125,
+          235.0
+        ],
+        [
+          0.013,
+          91.0
+        ],
+        [
+          0.0135,
+          30.0
+        ],
+        [
+          0.014,
+          1103.0
+        ],
+        [
+          0.0155,
+          28.0
+        ],
+        [
+          0.016,
+          281.0
+        ],
+        [
+          0.0165,
+          241.0
+        ],
+        [
+          0.017,
+          251.0
+        ],
+        [
+          0.0175,
+          241.0
+        ]
+      ],
+      "last_price": 0.002,
+      "settlement_price": 0.020151,
+      "min_price": 0.0001,
+      "max_price": 0.0495,
+      "open_interest": 694.0,
+      "mark_price": 0.0114,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.012,
+      "best_bid_price": 0.0105,
+      "underlying_index": "ETH-17DEC26",
+      "estimated_delivery_price": 1390.53,
+      "underlying_price": 1390.38,
+      "mark_iv": 66.61,
+      "bid_iv": 57.75,
+      "ask_iv": 73.5,
+      "best_ask_amount": 305.0,
+      "best_bid_amount": 391.0
+    },
+    "bid_levels": 9,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1400-C",
+    "received_at": "2026-12-17T01:54:41.843527+00:00",
+    "book": {
+      "timestamp": 1797472481508,
+      "state": "open",
+      "stats": {
+        "high": 0.0145,
+        "low": 0.0002,
+        "volume": 6533.0,
+        "price_change": -68.0,
+        "volume_delayed": 0.0,
+        "volume_realtime": 6533.0,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 15152.21,
+        "volume_usd": 15152.21
+      },
+      "greeks": {
+        "delta": 0.3469,
+        "gamma": 0.01549,
+        "vega": 0.13527,
+        "theta": -4.39923,
+        "rho": 0.00331
+      },
+      "change_id": 145929057891,
+      "index_price": 1390.53,
+      "instrument_name": "ETH-17DEC26-1400-C",
+      "bids": [
+        [
+          0.0036,
+          48.0
+        ],
+        [
+          0.0035,
+          695.0
+        ],
+        [
+          0.0034,
+          436.0
+        ],
+        [
+          0.0033,
+          394.0
+        ],
+        [
+          0.0032,
+          481.0
+        ],
+        [
+          0.0025,
+          27.0
+        ],
+        [
+          0.002,
+          27.0
+        ],
+        [
+          0.0019,
+          30.0
+        ],
+        [
+          0.0018,
+          265.0
+        ],
+        [
+          0.0017,
+          1736.0
+        ]
+      ],
+      "asks": [
+        [
+          0.0042,
+          701.0
+        ],
+        [
+          0.0043,
+          695.0
+        ],
+        [
+          0.0044,
+          396.0
+        ],
+        [
+          0.0045,
+          185.0
+        ],
+        [
+          0.0047,
+          24.0
+        ],
+        [
+          0.0048,
+          1.0
+        ],
+        [
+          0.0049,
+          67.0
+        ],
+        [
+          0.0055,
+          1408.0
+        ],
+        [
+          0.006,
+          87.0
+        ],
+        [
+          0.0065,
+          483.0
+        ]
+      ],
+      "last_price": 0.004,
+      "settlement_price": 0.011869,
+      "min_price": 0.0001,
+      "max_price": 0.038,
+      "open_interest": 3190.0,
+      "mark_price": 0.004,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.0042,
+      "best_bid_price": 0.0036,
+      "underlying_index": "ETH-17DEC26",
+      "estimated_delivery_price": 1390.53,
+      "underlying_price": 1390.38,
+      "mark_iv": 65.04,
+      "bid_iv": 61.43,
+      "ask_iv": 67.61,
+      "best_ask_amount": 701.0,
+      "best_bid_amount": 48.0
+    },
+    "bid_levels": 10,
+    "ask_levels": 10
+  },
+  {
+    "asset": "ETH",
+    "instrument": "ETH-17DEC26-1360-C",
+    "received_at": "2026-12-17T01:54:41.848802+00:00",
+    "book": {
+      "timestamp": 1797472480466,
+      "state": "open",
+      "stats": {
+        "high": 0.017,
+        "low": 0.0016,
+        "volume": 360.0,
+        "price_change": -63.6364,
+        "volume_delayed": 0.0,
+        "volume_realtime": 360.0,
+        "volume_delayed_usd": 0.0,
+        "volume_realtime_usd": 3879.89,
+        "volume_usd": 3879.89
+      },
+      "greeks": {
+        "delta": 0.87098,
+        "gamma": 0.00768,
+        "vega": 0.0771,
+        "theta": -2.88269,
+        "rho": 0.00819
+      },
+      "change_id": 145929050762,
+      "index_price": 1390.53,
+      "instrument_name": "ETH-17DEC26-1360-C",
+      "bids": [
+        [
+          0.021,
+          32.0
+        ],
+        [
+          0.0205,
+          685.0
+        ],
+        [
+          0.0175,
+          200.0
+        ],
+        [
+          0.017,
+          200.0
+        ],
+        [
+          0.0165,
+          200.0
+        ],
+        [
+          0.016,
+          200.0
+        ],
+        [
+          0.0155,
+          200.0
+        ]
+      ],
+      "asks": [
+        [
+          0.0255,
+          32.0
+        ],
+        [
+          0.026,
+          685.0
+        ],
+        [
+          0.029,
+          200.0
+        ],
+        [
+          0.0295,
+          200.0
+        ],
+        [
+          0.03,
+          200.0
+        ],
+        [
+          0.0305,
+          200.0
+        ],
+        [
+          0.031,
+          200.0
+        ]
+      ],
+      "last_price": 0.006,
+      "settlement_price": 0.030646,
+      "min_price": 0.0001,
+      "max_price": 0.0625,
+      "open_interest": 545.0,
+      "mark_price": 0.0232,
+      "interest_rate": 0.0,
+      "best_ask_price": 0.0255,
+      "best_bid_price": 0.021,
+      "underlying_index": "ETH-17DEC26",
+      "estimated_delivery_price": 1390.53,
+      "underlying_price": 1390.38,
+      "mark_iv": 74.77,
+      "bid_iv": 0.0,
+      "ask_iv": 109.59,
+      "best_ask_amount": 32.0,
+      "best_bid_amount": 32.0
+    },
+    "bid_levels": 7,
+    "ask_levels": 7
+  }
+]

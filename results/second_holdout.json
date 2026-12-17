@@ -1,0 +1,41 @@
+{
+  "period": [
+    "2026-01-01",
+    "2026-12-01"
+  ],
+  "selected": "always",
+  "metrics": {
+    "days": 334,
+    "total_return": 0.007305497512930081,
+    "annualized_return": 0.007986253357213924,
+    "annualized_volatility": 0.0013089379502240791,
+    "sharpe": 6.077807513300932,
+    "sortino": 8.396409085305994,
+    "max_drawdown": -0.0015689096725840512,
+    "calmar": 5.090320683701487,
+    "total_cost": 11.597348144568986,
+    "funding_pnl": 85.3825709298301,
+    "basis_pnl": -0.7302476559886419,
+    "trades": 2,
+    "win_rate": 1.0,
+    "average_trade_pnl": 36.52748756463626,
+    "profit_factor": null,
+    "turnover_multiple": 1.2885017819081446,
+    "mean_gross_utilization": 0.6304257687939904
+  },
+  "bootstrap": {
+    "block_days": 14,
+    "replicates": 2000,
+    "sharpe_95_interval": [
+      2.205187103610771,
+      12.470650410755828
+    ],
+    "total_return_95_interval": [
+      0.003069803079931671,
+      0.01144298482991992
+    ],
+    "share_nonpositive_return": 0.0005
+  },
+  "hypothetical_4pct_cash_hurdle_sharpe": -23.887570473833975,
+  "note": "Additional untouched historical period, frozen rule and costs; bar proxies, no forward orders."
+}

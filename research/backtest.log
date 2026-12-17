@@ -1,0 +1,53 @@
+{
+  "selected": "always",
+  "holdout": {
+    "days": 365,
+    "total_return": 0.019650185758398386,
+    "annualized_return": 0.019650185758398386,
+    "annualized_volatility": 0.0015589488667221893,
+    "sharpe": 12.483632051402772,
+    "sortino": 20.460003938109676,
+    "max_drawdown": -0.0006682566335756146,
+    "calmar": 29.40514881723943,
+    "total_cost": 13.802155687241662,
+    "funding_pnl": 209.76842285910737,
+    "basis_pnl": 0.5355904121055095,
+    "trades": 2,
+    "win_rate": 1.0,
+    "average_trade_pnl": 98.25092879198561,
+    "profit_factor": null,
+    "turnover_multiple": 1.533468308694642,
+    "mean_gross_utilization": 0.7931103310231419
+  },
+  "bootstrap": {
+    "block_days": 14,
+    "replicates": 2000,
+    "sharpe_95_interval": [
+      7.742985538730474,
+      18.850776809152773
+    ],
+    "total_return_95_interval": [
+      0.015053965877062914,
+      0.02484023295853281
+    ],
+    "share_nonpositive_return": 0.0
+  },
+  "passive_spot_benchmark": {
+    "days": 365,
+    "total_return": -0.06883957794619122,
+    "annualized_return": -0.06883957794619122,
+    "annualized_volatility": 0.496800133163836,
+    "sharpe": 0.10558941900303137,
+    "sortino": 0.14556395520546395,
+    "max_drawdown": -0.44607227753829015,
+    "calmar": -0.1543238201801997
+  },
+  "beta_to_equal_weight_spot": 0.0003298810652396287,
+  "limitations": [
+    "No orderbook history: 8h bar opens are fill proxies",
+    "Funding uses perp opening price, not venue mark",
+    "No exchange funding eligibility, borrow, liquidation simulation, or US execution availability",
+    "Full per-leg collateral assumption; no interest on cash",
+    "No final holdout tuning; bootstrap is conditional on selected strategy and not multiple-testing adjusted"
+  ]
+}
